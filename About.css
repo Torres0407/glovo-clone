@@ -1,0 +1,94 @@
+:root{
+    --headercolor:black;
+    --primarycolor:#1e89b5;
+    --background-color: #f16011;
+    --saved:#f16011;
+}
+body{
+    position: relative;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: var(--background-color);
+    color: var(--headercolor);
+
+}
+.nav-container{
+    position: fixed;
+    background-color: #ffffffdf;
+    height: 18vh;
+    margin: -10px;
+    margin-top: -10%;
+    width: 100.2%;
+}
+#im1{
+    width: 90px;
+    height: auto;
+    padding: 5px;    
+}
+.navbar{
+    text-align: center;
+    text-decoration: none;
+    margin-top: -5%;
+    margin-left: 12%;
+    position: relative;
+    position: sticky;
+}
+
+.navbar a{
+    text-align: center;
+    font-size: 1.4rem;
+    text-decoration: none;
+    padding: 10px 10px;
+    color: var(--primarycolor);
+    font-weight: bold;
+    font-family: "Cabin" sans-serif;
+    font-style: normal;
+    
+}
+
+.navbar a:hover{
+    color:black;
+    cursor: pointer;
+}
+.overlay-container{
+    position: relative;
+    width: auto;
+    height: auto;
+    display: inline-block;
+}
+.overlay{
+    position: absolute;
+    margin-left: 10%;
+    padding: auto;
+    background-color: #1e8ab5a5;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    display: flex;
+    flex-direction: column;
+}
+.overlay a{
+    color: white;
+    font-size: 1.2em;
+}
+.overlay-container:hover .overlay{
+    opacity: 1;
+}
+.con{
+    margin-top: 5%;
+    /* border: 2px solid var(--background-color);
+    background-color: var(--background-color); */
+}
+.container{
+    margin: 10%;
+    font-weight: bold;
+}
+#pencil3{
+    margin: -20%;
+    margin-left: -20%;
+    width: 150%;
+    height: 50%;
+    opacity: 3;
+}
+/* .abtus{
+    margin-top: 1%;
+    font-size: 2em;
+} */
